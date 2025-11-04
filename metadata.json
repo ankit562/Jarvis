@@ -1,0 +1,8 @@
+{
+  "name": "JARVISAIassist",
+  "description": "JARVISAIassist is a personal AI assistant featuring a conversational chat interface and text-to-speech voice output, powered by Google's Gemini API.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
